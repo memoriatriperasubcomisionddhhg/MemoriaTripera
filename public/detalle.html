@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biografía | Memoria Tripera</title>
+    <meta name="description" content="Consultá la biografía, fotografías y materiales vinculados a las historias de Memoria Tripera.">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Memoria Tripera">
+    <meta property="og:title" content="Biografía | Memoria Tripera">
+    <meta property="og:description" content="Consultá la biografía, fotografías y materiales vinculados a las historias de Memoria Tripera.">
+    <meta property="og:url" content="https://luciavega.github.io/MemoriaTripera_2026/detalle.html">
+    <meta property="og:image" content="https://luciavega.github.io/MemoriaTripera_2026/recursos/logo.png">
+    <meta property="og:image:alt" content="Escudo del Club de Gimnasia y Esgrima La Plata">
+    <link rel="icon" type="image/png" href="recursos/logo.png">
+    <link rel="stylesheet" href="styles.css" />
+    <script src="nav.js" defer></script>
+    <script src="youtube-lazy.js" defer></script>
+    <script src="glosario.js"></script>
+    <script src="biografias.js" defer></script>
+    <style>
+        .bio-layout {
+            width: min(calc(100% - 2 * var(--space-page)), 1360px);
+        }
+
+        .bio-resultados-laterales {
+            max-height: 16rem;
+            overflow: auto;
+            padding-left: 1.25rem;
+        }
+
+        .bio-resultados-laterales a {
+            color: var(--color-primary);
+        }
+
+        .bio-resultados-laterales [aria-current="page"] {
+            font-weight: 700;
+        }
+
+        #detalle-container .bio-text-flow > p {
+            margin: 0 0 1em;
+            text-align: justify;
+            white-space: pre-wrap;
+        }
+
+        #detalle-container .bio-texto-word > p {
+            margin: 0;
+        }
+
+        #detalle-container #bio-texto mark {
+            padding: 0.05em 0.12em;
+            background: rgba(var(--color-primary-rgb), 0.12);
+            color: inherit;
+        }
+
+        #detalle-container .bio-img.bio-retrato-completo {
+            object-fit: contain;
+            object-position: center;
+        }
+
+        .bio-header {
+            margin: 2rem auto 0;
+            width: min(100%, 72rem);
+            padding: 0 1rem;
+            text-align: left;
+        }
+
+        .bio-top {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .bio-img {
+            display: block;
+            width: auto;
+            max-width: min(100%, 300px);
+            max-height: 280px;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .bio-info {
+            text-align: left;
+            font-size: 1.2rem;
+        }
+
+        #bio-id {
+            font-family: 'Vanguard CF SemiBold', sans-serif;
+            font-size: 2.8rem;
+            color: #242750;
+        }
+
+        #bio-subtitulo {
+            margin-top: 0.3rem;
+            font-style: italic;
+            text-wrap: balance;
+        }
+
+        #bio-subtitulo .bio-subtitulo-unidad {
+            white-space: nowrap;
+        }
+
+        #bio-texto {
+            margin-top: 2rem;
+            white-space: pre-wrap;
+            width: 100%;
+            font-family: 'The Seasons', Georgia, serif;
+            font-size: 1.1rem;
+        }
+
+        .bio-video-embed {
+            width: min(100%, 760px);
+            max-width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;
+            margin: 30px auto 10px;
+            display: block;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+        }
+
+        #detalle-container .playlist-section .youtube-facade-embed {
+            margin: 0;
+        }
+
+        .bio-nav {
+            margin: 4rem 0 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            gap: 1rem;
+        }
+
+        .bio-nav-link {
+            min-width: 220px;
+            border: 2px solid #242750;
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            text-decoration: none;
+            color: #242750;
+            font-family: 'Public Sans', sans-serif;
+            font-size: 1rem;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.88);
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .bio-nav-link:hover,
+        .bio-nav-link:focus-visible {
+            background: #242750;
+            color: #fff;
+            outline: none;
+        }
+
+        .bio-nav-link[aria-disabled="true"] {
+            pointer-events: none;
+            border-color: #9fb0bf;
+            color: #7b8a98;
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .bio-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .bio-info {
+                text-align: left;
+            }
+
+            .bio-nav {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .bio-nav-link {
+                width: 100%;
+                min-width: 0;
+            }
+
+            .bio-video-embed {
+                width: 100%;
+                max-width: 100%;
+                margin: 20px auto 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header class="encabezado">
+    <img class="encabezado-rasgado" src="recursos/Header.svg" alt="" aria-hidden="true">
+    <div class="contenido-header">
+        <div class="logo">
+            <img src="./logo_club.png" alt="" width="244" height="374">
+            <span class="logo-nombre">Memoria<br>Tripera</span>
+        </div>
+        <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú de navegación">
+            <span class="nav-toggle-label">Menú</span>
+            <span class="nav-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+        <nav class="navbar" id="primary-navigation" aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nuestro trabajo</a></li>
+                <li><a href="biografias.html" aria-current="true">Biografías</a></li>
+                <li><a href="notas.html">Malvinas</a></li>
+                <li><a href="notas-web.html">Notas</a></li>
+                <li><a href="colaboradores.html">Colaboradores</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor-principal bio-layout">
+    <aside class="sidebar" data-filtros-biografias aria-label="Filtros de biografías">
+        <p id="estado-resultados" role="status" aria-live="polite">Cargando biografías…</p>
+        <ul class="bio-resultados-laterales" id="grid" aria-label="Resultados de biografías" aria-busy="true" hidden></ul>
+    </aside>
+    <div id="detalle-container">
+        <h1 id="detalle-status">Biografía</h1>
+        <p role="status" aria-live="polite">Cargando biografía…</p>
+    </div>
+</main>
+
+<dialog class="bio-image-dialog" id="bio-image-dialog" aria-label="Fotografía ampliada">
+    <button class="bio-image-close" id="bio-image-close" type="button" aria-label="Cerrar fotografía">
+        <span aria-hidden="true">&times;</span>
+    </button>
+    <img id="bio-image-full" alt="">
+</dialog>
+
+<script>
+const params = new URLSearchParams(location.search);
+const id = params.get('id');
+const visorFoto = document.getElementById('bio-image-dialog');
+const fotoCompleta = document.getElementById('bio-image-full');
+let fotoActivadora = null;
+
+document.getElementById('bio-image-close').addEventListener('click', () => visorFoto.close());
+visorFoto.addEventListener('click', event => {
+    if (event.target === visorFoto) visorFoto.close();
+});
+visorFoto.addEventListener('cancel', event => {
+    event.preventDefault();
+    visorFoto.close();
+});
+visorFoto.addEventListener('close', () => fotoActivadora?.focus());
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && visorFoto.open) {
+        event.preventDefault();
+        visorFoto.close();
+    }
+});
+
+function escaparHTML(valor) {
+    return String(valor).replace(/[&<>"']/g, caracter => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    })[caracter]);
+}
+
+function urlBiografias() {
+    const query = new URLSearchParams(new URLSearchParams(location.search).get('filtros') || '').toString();
+    return `biografias.html${query ? `?${query}` : ''}`;
+}
+
+function urlDetalle(persona) {
+    const parametros = new URLSearchParams({ id: persona.id });
+    const filtrosGuardados = new URLSearchParams(location.search).get('filtros');
+    if (filtrosGuardados) parametros.set('filtros', filtrosGuardados);
+    return `detalle.html?${parametros.toString()}`;
+}
+
+function enlacesRetorno() {
+    return `<p><a class="bio-back-link" href="${urlBiografias()}">← Volver a biografías</a> <a class="bio-back-link" href="index.html">Ir al inicio</a></p>`;
+}
+
+function construirLinkNavegacion(persona, etiqueta) {
+    if (!persona) {
+        return `<span class="bio-nav-link" aria-disabled="true">${etiqueta}</span>`;
+    }
+
+    return `<a class="bio-nav-link" href="${urlDetalle(persona)}" aria-label="${etiqueta}: ${escaparHTML(persona.nombre)}">${etiqueta}<span class="bio-nav-name">${escaparHTML(persona.nombre)}</span></a>`;
+}
+
+function activarCompartirBiografia(persona, url) {
+    const dialogo = document.getElementById('bio-share-dialog');
+    const estado = dialogo.querySelector('[role="status"]');
+    const campo = dialogo.querySelector('input');
+    const copiar = dialogo.querySelector('[data-copy-share]');
+    const instagram = dialogo.querySelector('[data-instagram-share]');
+    const accesoInstagram = dialogo.querySelector('[data-instagram-inbox]');
+    let botonActivador;
+    const mensaje = `Conocé la historia de ${persona.nombre} en Memoria Tripera, un proyecto de reconstrucción de la memoria colectiva del Club de Gimnasia y Esgrima La Plata.`;
+    const contenido = `${mensaje}\n\n${url}`;
+    const datos = { title: `${persona.nombre} | Memoria Tripera`, text: mensaje, url };
+    const destinos = {
+        whatsapp: `https://wa.me/?text=${encodeURIComponent(contenido)}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`,
+        telegram: `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(mensaje)}`,
+        x: `https://twitter.com/intent/tweet?url=${encodeURIComponent(url)}&text=${encodeURIComponent(mensaje)}`,
+        linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
+        correo: `mailto:?subject=${encodeURIComponent(datos.title)}&body=${encodeURIComponent(contenido)}`
+    };
+
+    for (const [servicio, enlace] of Object.entries(destinos)) {
+        dialogo.querySelector(`[data-share-to="${servicio}"]`).href = enlace;
+    }
+
+    document.querySelectorAll('[data-share-biografia]').forEach(boton => {
+        boton.addEventListener('click', async () => {
+            if (navigator.share) {
+                try {
+                    await navigator.share(datos);
+                    return;
+                } catch (error) {
+                    if (error.name === 'AbortError') return;
+                }
+            }
+            campo.hidden = true;
+            accesoInstagram.hidden = true;
+            estado.textContent = '';
+            if (!dialogo.open) {
+                botonActivador = boton;
+                dialogo.showModal();
+            }
+        });
+    });
+
+    async function copiarEnlace(boton) {
+        const paraInstagram = boton === instagram;
+        accesoInstagram.hidden = !paraInstagram;
+        const confirmacion = paraInstagram ? 'Enlace copiado. Pegalo en un mensaje de Instagram.' : 'Enlace copiado.';
+        try {
+            await navigator.clipboard.writeText(url);
+            campo.hidden = true;
+            estado.textContent = confirmacion;
+        } catch {
+            campo.value = url;
+            campo.hidden = false;
+            campo.focus();
+            campo.select();
+            if (document.execCommand('copy')) {
+                boton.focus();
+                campo.hidden = true;
+                estado.textContent = confirmacion;
+            } else {
+                estado.textContent = 'Copiá el enlace seleccionado.';
+            }
+        }
+    }
+    copiar.addEventListener('click', () => copiarEnlace(copiar));
+    instagram.addEventListener('click', () => copiarEnlace(instagram));
+
+    dialogo.addEventListener('click', event => {
+        if (event.target === dialogo) dialogo.close();
+    });
+    dialogo.addEventListener('cancel', event => {
+        event.preventDefault();
+        dialogo.close();
+    });
+    dialogo.addEventListener('close', () => botonActivador?.focus({ preventScroll: true }));
+}
+
+const videosPorId = {
+    'alaye-dematti-carlos-esteban': {
+        src: 'https://www.youtube.com/embed/YyYmKBZ2qaM?list=PL5lB4sns5dJUWznzPadUoEehXe8pWdFSR',
+        title: 'Carlos Esteban Alaye Dematti | Socio Honorario de Gimnasia'
+    },
+    'amuchastegui-messina-gladys-mabel': {
+        src: 'https://www.youtube.com/embed/Dxs99ndSwMQ?si=dhrUdi1eV1ztyZSj',
+        title: 'Gladys Mabel Amuchastegui Messina | Socia Honorario de Gimnasia'
+    },
+    'arrua-lavochnik-nestor-edgardo': {
+        src: 'https://www.youtube.com/embed/mya_BGbgetE?si=_c4nwLyKKs47YAD6',
+        title: 'Nestor Edgardo Arrua Lavochnik | Socio Honorario de Gimnasia'
+    },
+    'attademo-abigail-armando': {
+        src: 'https://www.youtube.com/embed/0TmEo3mkq0k?si=QD8hlEzJPShJAq2p',
+        title: 'Abigail Armando Attademo | Socio Honorario de Gimnasia'
+    },
+    'axat-demarchi-rodolfo-jorge': {
+        src: 'https://www.youtube.com/embed/oncUabvPDd0?si=bG26VZwxWF14mwyC',
+        title: 'Rodolfo Jorge Axat Demarchi | Socio Honorario de Gimnasia'
+    },
+    'bacchini-gomila-hector-federico': {
+        src: 'https://www.youtube.com/embed/5S8xiFKPQIg?si=OWoCyg0Idd0e9pvu',
+        title: 'Hector Federico Bacchini Gomila | Socio Honorario de Gimnasia'
+    },
+    'balut-gianini-pablo-alberto': {
+        src: 'https://www.youtube.com/embed/qGUDl-AU7V0?si=7XpZEBtajqL4BNNn',
+        title: 'Pablo Alberto Balut Gianini | Socio Honorario de Gimnasia'
+    },
+    'benitez-mallada-pedro-ramon': {
+        src: 'https://www.youtube.com/embed/Si8cGl2sETo?si=puX854gtakSpj-Uh',
+        title: 'Pedro Ramon Benitez Mallada | Socio Honorario de Gimnasia'
+    },
+    'benitez-reguera-julio-fabian': {
+        src: 'https://www.youtube.com/embed/J8DHBcHZdWA?si=luUGCUeTuYA7FOQx',
+        title: 'Julio Fabian Benitez Reguera | Socio Honorario de Gimnasia'
+    },
+    'bossio-urriza-alberto-oscar': {
+        src: 'https://www.youtube.com/embed/CFz-yYJZTV4?si=GOePsP22LbPZIP6A',
+        title: 'Alberto Oscar Bossio Urriza | Socio Honorario de Gimnasia'
+    },
+     'brawerman-zeff-alfredo-oscar': {
+        src: 'https://www.youtube.com/embed/FLsTwAe15iU?si=4W03C5DImwDr67tE',
+        title: 'Alfredo Oscar Brawerman Zeff | Socio Honorario de Gimnasia'
+    },
+    'carrera-tomatti-eduardo': {
+        src: 'https://www.youtube.com/embed/7sHD6vm4rW4?si=tT40Y-KoLvXW9Rh_',
+        title: 'Eduardo Carrera Tomatti | Socio Honorario de Gimnasia'
+    },
+     'carrera-tomatti-ricardo-raul': {
+        src: 'https://www.youtube.com/embed/7sHD6vm4rW4?si=tT40Y-KoLvXW9Rh_',
+        title: 'Ricardo Raul Carrera Tomatti | Socio Honorario de Gimnasia'
+    },
+    'ciancio-alegre-luis-alberto': {
+        src: 'https://www.youtube.com/embed/beSQ8TOyxfE?si=gzixdyXflaXPLsA0',
+        title: 'Luis Alberto Ciancio Alegre | Socio Honorario de Gimnasia'
+    },
+    'cena-campanaro-jorge-nestor': {
+        src: 'https://www.youtube.com/embed/9vGaJntHbcM?si=HDoozH9oXUJ-UmDX',
+        title: 'Jorge Nestor Cena Campanaro | Socio Honorario de Gimnasia'
+    },
+     'corsiglia-daniele-hugo-arnaldo': {
+        src: 'https://www.youtube.com/embed/TCgthVL6v5c?si=6Y5HZ80ad256Brc6',
+        title: 'Daniele Hugo Arnaldo Corsiglia | Socio Honorario de Gimnasia'
+    },
+    'delicostas-echarri-jorge-ruben': {
+        src: 'https://www.youtube.com/embed/_Dq1ZUe-l78?si=ZJ8IGlpbrJJtJ-QW',
+        title: 'Jorge Ruben Delicostas Echarri | Socio Honorario de Gimnasia'
+    },
+    'de-livano-jorge-corina': {
+        src: 'https://www.youtube.com/embed/Ux7_baYPSxQ?si=cjrjfpWHVf3x0f4C',
+        title: 'Albarracin Corina De Liviano Jorge | Socia Honorario de Gimnasia'
+    },
+     'de-marco-busciacco-ambrosio-francisco': {
+        src: 'https://www.youtube.com/embed/vxqAr9dORbo?si=kcMIZoX2HMIIa7cn',
+        title: 'Francisco De Marco Busciacco Ambrosio | Socio Honorario de Gimnasia'
+    },
+    'del-buono-alba-rosa-estela': {
+        src: 'https://www.youtube.com/embed/y0b1dgXy4JY?si=nd2VKUdl0u4HcuGI',
+        title: 'Alba Rosa Estela Del Buono | Socia Honorario de Gimnasia'
+    },
+     'di-bastiano-curcio-guillermo-ruben': {
+        src: 'https://www.youtube.com/embed/mya_BGbgetE?si=VcqaIL96dhtZTytX',
+        title: 'Guillermo Ruben Di Bastiano Curcio | Socio Honorario de Gimnasia'
+    },
+    'di-giacinti-torrillas-julio-cesar': {
+        src: 'https://www.youtube.com/embed/4P-oBZDmrFg?si=n3gLFZ2bUwDnCk39',
+        title: 'Julio Cesar Di Giacinti Torrillas | Socio Honorario de Gimnasia'
+    },
+     'disalvo-di-francesco-pedro-alfredo': {
+        src: 'https://www.youtube.com/embed/8kiddsWM9wc?si=0vnyh3ZACOtvs4xv',
+        title: 'Pedro Alfredo Disalvo Di Francesco | Socio Honorario de Gimnasia'
+    },
+    'falcone-mendez-maria-claudia': {
+        src: 'https://www.youtube.com/embed/HdDKcLP5rQI?si=OLV9jCtJRT87m07A',
+        title: 'Maria Claudia Falcone Mendez | Socia Honorario de Gimnasia'
+    },
+     'fonseca-cuenca-nestor-narciso': {
+        src: 'https://www.youtube.com/embed/XufFa6IyWQM?si=h53hcTCA3tFjg8K5',
+        title: 'Nestor Narciso Fonseca Cuenca | Socio Honorario de Gimnasia'
+    },
+    'fueyo-pedraza-roberto-rene': {
+        src: 'https://www.youtube.com/embed/KFhe2sBichc?si=1Ykfl1psYHDlueEL',
+        title: 'Roberto Rene Fueyo Pedraza | Socio Honorario de Gimnasia'
+    },
+     'giglio-valli-carlos-alberto': {
+        src: 'https://www.youtube.com/embed/fCK12iRqcwQ?si=wZ2WS3iA62G0AVkG',
+        title: 'Carlos Alberto Giglio Valli | Socio Honorario de Gimnasia'
+    },
+    'guadix-vignau-gervasio-martin': {
+        src: 'https://www.youtube.com/embed/gl3O0Kn0lcs?si=ZuP5T6IyjKVAe0e8',
+        title: 'Gervasio Martin Guadix Vignau | Socio Honorario de Gimnasia'
+    },
+     'guzner-lorenzo-ana-maria': {
+        src: 'https://www.youtube.com/embed/h7OxfCxyf8s?si=mLlYWNanKyH4ddqr',
+        title: 'Ana Maria Guzner Lorenzo | Socia Honorario de Gimnasia'
+    },
+    'itzigsohn-naymark-matilde': [
+        {
+            src: 'https://www.youtube.com/embed/3y3_pv318VI?si=hNpCJNTKi1dlT-co',
+            title: 'Matilde Itzigsohn Naymark | Socia Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/LTeKdffpSZQ',
+            title: 'Matilde Itzigsohn Naymark | Segunda entrevista'
+        }
+    ],
+     'jauregui-juan-martin': {
+        src: 'https://www.youtube.com/embed/or7fRhbUMoQ?si=j6PdUOlHy54ZcF7H',
+        title: 'Juan Martin Jauregui | Socio Honorario de Gimnasia'
+    },
+    'lara-perez-guillermo-antonio': {
+        src: 'https://www.youtube.com/embed/EEKe5Eab3xk?si=G_G_AEto2E6ve_YU',
+        title: 'Guillermo Antonio Lara Perez | Socio Honorario de Gimnasia'
+    },
+     'larcamon-garcia-amelia-ercilia': {
+        src: 'https://www.youtube.com/embed/IgMrFC7IrqU?si=Kga0NTKztZ1AgG-E',
+        title: 'Amelia Ercilia Larcamon Garcia | Socia Honorario de Gimnasia'
+    },
+    'logiurato-alvarez-haroldo-santos': {
+        src: 'https://www.youtube.com/embed/JDOEP2T9hZE?si=eK0v3g568eWN6Cdh',
+        title: 'Haroldo Santos Logiurato Alvarez | Socio Honorario de Gimnasia'
+    },
+     'logiurato-alvarez-luis-maria': {
+        src: 'https://www.youtube.com/embed/JDOEP2T9hZE?si=eK0v3g568eWN6Cdh',
+        title: 'Luis Maria Logiurato Alvarez | Socio Honorario de Gimnasia'
+    },
+    'logiurato-diaz-fabian-haroldo': {
+        src: 'https://www.youtube.com/embed/JDOEP2T9hZE?si=eK0v3g568eWN6Cdh',
+        title: 'Fabian Haroldo Logiurato Diaz | Socio Honorario de Gimnasia'
+    },
+    'lopez-muntaner-francisco-bartolome': [
+        {
+            src: 'https://www.youtube.com/embed/Mw7jTzaEyAI?si=E3ffi3eyCSRt2vlF',
+            title: 'Francisco Bartolome Lopez Muntaner | Socio Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/iBDjeyDc2nw',
+            title: 'Entrevista sobre Francisco Bartolomé López Muntaner'
+        }
+    ],
+     'loyola-gonzalez-de-paz-luisa-mabel': {
+        src: 'https://www.youtube.com/embed/fF5_OorID5w?si=yQNbIg311E4Shnrv',
+        title: 'Luisa Mabel Loyola Gonzalez de Paz | Socia Honorario de Gimnasia'
+    },
+    'matamoros-lopez-julio-alberto': {
+        src: 'https://www.youtube.com/embed/q7uOocVduKc?si=aW2ruxHEDrwobWxe',
+        title: 'Julio Alberto Matamoros Lopez | Socio Honorario de Gimnasia'
+    },
+     'mendiburu-elicabe-moler-daniel-eduardo': {
+        src: 'https://www.youtube.com/embed/xgB7ZivEjio?si=rAb9Lz0zEaD4-NT9',
+        title: 'Daniel Eduardo Mendiburu Elicabe Moler | Socio Honorario de Gimnasia'
+    },
+     'mucciolo-scipioni-irene-nelida': {
+        src: 'https://www.youtube.com/embed/Ob0GIS5yx7o?si=d-4nSFZzewxkmNOd',
+        title: 'Irene Nelida Mucciolo Scipioni | Socia Honorario de Gimnasia'
+    },
+    'munitis-orione-luis': {
+        src: 'https://www.youtube.com/embed/Kshvi-aAkMc?si=tae3-kA-XsE6jl2y',
+        title: 'Luis Munitis Orione | Socio Honorario de Gimnasia'
+    },
+     'noriega-beltrame-mario-luis': {
+        src: 'https://www.youtube.com/embed/Vgg8nbVE-pM?si=KvbtOfkqoM_zk4YL',
+        title: 'Mario Luis Noriega Beltrame | Socio Honorario de Gimnasia'
+    },
+     'ogando-gibello-gustavo-ruben': {
+        src: 'https://www.youtube.com/embed/WDVDoc9ay_g?si=RNFK-tmqUPQtd5De',
+        title: 'Gustavo Ruben Ogando Gibello | Socio Honorario de Gimnasia'
+    },
+    'pascua-cruz-otilio-julio': {
+        src: 'https://www.youtube.com/embed/-tQvaZnDpK0?si=ISNvcdao8tJwL6HL',
+        title: 'Otilio Julio Pascua Cruz | Socio Honorario de Gimnasia'
+    },
+     'pereira-rossi-biscayart-eduardo-daniel': {
+        src: 'https://www.youtube.com/embed/BBxa0IiFx5M?si=xYOnb25e2Q25BSop',
+        title: 'Eduardo Daniel Pereira Rossi Biscayart | Socio Honorario de Gimnasia'
+    },
+     'piovoso-mengarelli-antonio-enrique': {
+        src: 'https://www.youtube.com/embed/RjeDp7QucdI?si=bVEi5JV3WeUsdwg_',
+        title: 'Antonio Enrique Piovoso Mengarelli | Socio Honorario de Gimnasia'
+    },
+     'racero-pereda-daniel-alberto': {
+        src: 'https://www.youtube.com/embed/y4u1szBA6S0?si=sSBmmBC3mnkEn9F-',
+        title: 'Daniel Alberto Racero Pereda | Socio Honorario de Gimnasia'
+    },
+    'rave-rivas-ricardo-arturo': {
+        src: 'https://www.youtube.com/embed/Gnlbdo-TygQ?si=iwssJFPzXOYz4Ofh',
+        title: 'Ricardo Arturo Rave Rivas | Socio Honorario de Gimnasia'
+    },
+     'raverta-gorostiague-maria-ines': {
+        src: 'https://www.youtube.com/embed/XWLDtgOm000?si=J9ZVd24RiopIO5cr',
+        title: 'Maria Ines Raverta Gorostiague | Socia Honorario de Gimnasia'
+    },
+     'revoledo-mario-horacio': {
+        src: 'https://www.youtube.com/embed/ID-OV8U4kN8?si=6Uq6N5ep-yTN_Nqi',
+        title: 'Mario Horacio Revoledo | Socio Honorario de Gimnasia'
+    },
+     'rivelli-branda-horacio-omar': {
+        src: 'https://www.youtube.com/embed/y0b1dgXy4JY?si=Ap1yKxMwv1VNd8rW',
+        title: 'Horacio Omar Rivelli Branda | Socio Honorario de Gimnasia'
+    },
+    'rivelli-armendariz-roberto-abel': {
+        src: 'https://www.youtube.com/embed/y0b1dgXy4JY?si=Ap1yKxMwv1VNd8rW',
+        title: 'Roberto Abel Rivelli Armendariz | Socio Honorario de Gimnasia'
+    },
+     'rocamora-perilli-roberto-antonio': {
+        src: 'https://www.youtube.com/embed/m26n0L0H654?si=KvSghmvhfgXDzcuv',
+        title: 'Roberto Antonio Rocamora Perilli | Socio Honorario de Gimnasia'
+    },
+     'rodriguez-ceballos-justo-gregorio': {
+        src: 'https://www.youtube.com/embed/esHYLJfg1As?si=VsXmPwOjs7CJKeDI',
+        title: 'Justo Gregorio Rodriguez Ceballos | Socio Honorario de Gimnasia'
+    },
+     'rusconi-lencina-enrique-oscar': {
+        src: 'https://www.youtube.com/embed/PXr98wXYZAs?si=TRQ7ojjg1qzJCbmu',
+        title: 'Enrique Oscar Rusconi Lencina | Socio Honorario de Gimnasia'
+    },
+    'sanchez-santillan-miguel-benancio': [
+        {
+            src: 'https://www.youtube.com/embed/yD83Tfmb4AA?si=tiXOHbGEuPu7pH0b',
+            title: 'Miguel Benancio Sanchez Santillan | Socio Honorario de Gimnasia'
+        },
+        {
+            src: 'https://www.youtube.com/embed/qcQLDq841qI',
+            title: 'Entrevista sobre Miguel Benancio Sánchez Santillán'
+        }
+    ],
+     'scaccheri-butler-jose-alberto': {
+        src: 'https://www.youtube.com/embed/5m7bAa0r0bo?si=bgd3TqKQapyIDJrD',
+        title: 'Jose Alberto Scaccheri Butler | Socio Honorario de Gimnasia'
+    },
+     'tello-biscayart-pablo-daniel': {
+        src: 'https://www.youtube.com/embed/BBxa0IiFx5M?si=reuhYgIeB7NZeACO',
+        title: 'Pablo Daniel Tello Biscayart | Socio Honorario de Gimnasia'
+    },
+     'tello-biscayart-rafael-arnaldo': {
+        src: 'https://www.youtube.com/embed/BBxa0IiFx5M?si=reuhYgIeB7NZeACO',
+        title: 'Rafael Arnaldo Tello Biscayart | Socio Honorario de Gimnasia'
+    },
+    'tierno-franco-patricio-blas': {
+        src: 'https://www.youtube.com/embed/aEzVGm-9aM8?si=WbHUdaKjeB7q6WhD',
+        title: 'Franco Patricio Blas Tierno | Socio Honorario de Gimnasia'
+    },
+    'torres-ferrer-millan-luis-eduardo': {
+        src: 'https://www.youtube.com/embed/IgMrFC7IrqU?si=UnVLq68lsFUO2dV4',
+        title: 'Luis Eduardo Torres Ferrer Millan | Socio Honorario de Gimnasia'
+    },
+    'zuppa-rapacini-nestor-oscar': {
+        src: 'https://www.youtube.com/embed/rx77zeZILks?si=cYdLjhbqGoVqFgMa',
+        title: 'Nestor Oscar Zuppa Rapacini | Socio Honorario de Gimnasia'
+    }
+};
+
+Promise.all([
+  fetch('biografias.json').then(respuesta => {
+    if (!respuesta.ok) {
+      throw new Error(`No se pudieron cargar las biografías: HTTP ${respuesta.status}`);
+    }
+    return respuesta.json();
+  }),
+  fetch('biografias_fotos.json').then(respuesta => {
+    if (!respuesta.ok) {
+      throw new Error(`No se pudieron cargar las fotografías de archivo: HTTP ${respuesta.status}`);
+    }
+    return respuesta.json();
+  })
+])
+  .then(([personas, galerias]) => {
+    const p = personas.find(x => x.id === id);
+    if (!p) {
+      document.title = 'Biografía no encontrada | Memoria Tripera';
+      document.getElementById('detalle-container').innerHTML = `
+        <section class="bio-error" aria-labelledby="bio-error-title">
+          <h1 id="bio-error-title">Biografía no encontrada</h1>
+          <p>El enlace puede ser incorrecto o la ficha ya no está disponible.</p>
+          ${enlacesRetorno()}
+        </section>`;
+      return;
+    }
+
+    const listaOrdenada = [...personas].sort((a, b) =>
+      a.nombre.trim().localeCompare(b.nombre.trim(), 'es', { sensitivity: 'base' })
+    );
+    const indiceActual = listaOrdenada.findIndex(persona => persona.id === id);
+    const biografiaAnterior = indiceActual > 0 ? listaOrdenada[indiceActual - 1] : null;
+    const biografiaSiguiente = indiceActual < listaOrdenada.length - 1
+      ? listaOrdenada[indiceActual + 1]
+      : null;
+
+    const navHtml = `
+            <nav class="bio-nav" aria-label="Navegación entre biografías">
+                ${construirLinkNavegacion(biografiaAnterior, '← Anterior')}
+                ${construirLinkNavegacion(biografiaSiguiente, 'Siguiente →')}
+            </nav>
+        `;
+
+    const entradaVideos = videosPorId[p.id];
+    const videos = Array.isArray(entradaVideos) ? entradaVideos : entradaVideos ? [entradaVideos] : [];
+    const videoHtml = videos.length
+            ? `<section class="playlist-section">
+                    ${videos.map(video =>
+                        `<div class="youtube-facade" data-youtube-url="${escaparHTML(video.src)}" data-youtube-title="${escaparHTML(video.title || p.nombre)}"></div>`
+                    ).join('')}
+                </section>`
+            : '';
+
+    const fotoOriginal = p.foto.replace(/\\/g, '/');
+    const fotoGrande = p.foto_bio || (/\.webp$/i.test(fotoOriginal)
+      ? fotoOriginal
+      : `fotos/optimizadas/${p.id}-1200.jpg`);
+    const fotosAdicionales = galerias.find(galeria => galeria.id === p.id)?.fotos || [];
+    const construirFiguraAdicional = foto => `
+      <figure class="bio-inline-photo">
+        <button
+          class="bio-extra-image-trigger"
+          type="button"
+          data-image-src="${escaparHTML(foto.detalle)}"
+          data-image-alt="${escaparHTML(foto.alt)}"
+          aria-label="Ampliar fotografía de archivo de ${escaparHTML(p.nombre)}"
+        >
+          <img
+            class="bio-extra-photo"
+            src="${escaparHTML(foto.miniatura)}"
+            alt="${escaparHTML(foto.alt)}"
+            width="${foto.ancho}"
+            height="${foto.alto}"
+            loading="lazy"
+            decoding="async"
+          >
+        </button>
+      </figure>`;
+    const construirCarrusel = fotos => `
+      <section
+        class="bio-carousel"
+        aria-label="Fotografías adicionales de ${escaparHTML(p.nombre)}"
+      >
+        <div
+          class="bio-carousel-stage"
+          role="group"
+          tabindex="0"
+          aria-label="Carrusel de ${fotos.length} fotografías adicionales"
+        >
+          <figure class="bio-inline-photo">
+            <button
+              class="bio-extra-image-trigger"
+              type="button"
+              data-image-src="${escaparHTML(fotos[0].detalle)}"
+              data-image-alt="${escaparHTML(fotos[0].alt)}"
+              aria-label="Ampliar fotografía de archivo de ${escaparHTML(p.nombre)}"
+            >
+              <img
+                class="bio-extra-photo"
+                src="${escaparHTML(fotos[0].miniatura)}"
+                alt="${escaparHTML(fotos[0].alt)}"
+                width="${fotos[0].ancho}"
+                height="${fotos[0].alto}"
+                loading="lazy"
+                decoding="async"
+              >
+            </button>
+          </figure>
+        </div>
+        <div class="bio-carousel-controls" aria-label="Controles de fotografías">
+          <button class="bio-carousel-previous" type="button" aria-label="Fotografía anterior" disabled>Anterior</button>
+          <span class="bio-carousel-position" aria-live="polite">1 de ${fotos.length}</span>
+          <button class="bio-carousel-next" type="button" aria-label="Fotografía siguiente"${fotos.length === 1 ? ' disabled' : ''}>Siguiente</button>
+        </div>
+      </section>`;
+    const construirTextoConFotos = (texto, fotos, formatoWord) => {
+      const parrafos = formatoWord
+        ? texto.split('\n\n')
+        : texto.trim().split(/(?:\s*<br\s*\/?>){2,}|\r?\n[ \t]*\r?\n+/i).filter(Boolean);
+      const cantidad = parrafos.filter(parrafo => parrafo.trim()).length;
+      const posicion = Math.ceil(cantidad / 2);
+      const galeria = fotos.length === 0 ? '' : fotos.length === 1
+        ? construirFiguraAdicional(fotos[0])
+        : construirCarrusel(fotos);
+
+      let numeroParrafo = 0;
+      const textoConParrafos = parrafos
+        .map(parrafo => {
+          if (!parrafo.trim()) return `<p>${parrafo}<br></p>`;
+          numeroParrafo++;
+          const contenido = formatoWord ? parrafo
+            : parrafo.replace(/<strong>([^<]+)<\/strong>/gi, '<strong><mark>$1</mark></strong>');
+          return `<p>${contenido}</p>${numeroParrafo === posicion ? galeria : ''}`;
+        })
+        .join('\n\n');
+      return `<div class="bio-text-flow${formatoWord ? ' bio-texto-word' : ''}">${textoConParrafos}</div>`;
+    };
+    const titulo = document.createElement('template');
+    titulo.innerHTML = p.titulo_bio ?? escaparHTML(p.nombre);
+    const nombreVisible = titulo.content.textContent.replace(/^\s*\d+\)\s*/, '').trim();
+    const subtituloVisible = escaparHTML(p.subtitulo || '').replace(
+      /\p{L}+(?:-\p{L}+)+[,.;:]?|\b[A-Z]{2,}[,.]/gu,
+      '<span class="bio-subtitulo-unidad">$&</span>'
+    );
+
+    document.title = `${p.nombre} | Memoria Tripera`;
+    const descripcion = `${p.nombre}${p.subtitulo ? `: ${p.subtitulo}` : ''} | Memoria Tripera`;
+    document.querySelector('meta[name="description"]').content = descripcion;
+    document.querySelector('meta[property="og:title"]').content = document.title;
+    document.querySelector('meta[property="og:description"]').content = descripcion;
+    const metaUrl = document.querySelector('meta[property="og:url"]');
+    const urlPublica = new URL(metaUrl.content);
+    urlPublica.searchParams.set('id', p.id);
+    metaUrl.content = urlPublica.href;
+    document.querySelector('meta[property="og:image"]').content =
+      new URL(fotoGrande, window.location.href).href;
+
+    document.getElementById('detalle-container').innerHTML = `
+      <div class="bio-header">
+        <div class="bio-top">
+          <button class="bio-image-trigger" type="button" aria-label="Ampliar fotografía de ${escaparHTML(p.nombre)}">
+            <img src="${escaparHTML(fotoGrande)}" alt="Retrato de ${escaparHTML(p.nombre)}" class="bio-img${p.retrato_completo ? ' bio-retrato-completo' : ''}" decoding="async">
+          </button>
+          <div class="bio-info">
+            <h1 id="bio-id">${escaparHTML(nombreVisible)}</h1>
+            <div id="bio-subtitulo">${subtituloVisible}</div>
+          </div>
+        </div>
+        <div id="bio-texto">${construirTextoConFotos(p.texto, fotosAdicionales, Boolean(p.titulo_bio))}</div>
+                ${videoHtml}
+        <section class="bio-share-editorial" aria-labelledby="bio-share-heading">
+          <h2 id="bio-share-heading">La memoria se construye colectivamente.</h2>
+          <p>Compartí esta historia para que siga llegando a más personas.</p>
+          <button class="boton-contacto" type="button" data-share-biografia>Compartir esta historia</button>
+        </section>
+            ${navHtml}
+      </div>
+      <button class="bio-share-floating" type="button" data-share-biografia aria-label="Compartir esta historia">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="m8.7 10.5 6.6-3.8m-6.6 6.8 6.6 3.8"/>
+          <circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/>
+        </svg>
+      </button>
+      <dialog class="bio-share-dialog" id="bio-share-dialog" aria-labelledby="bio-share-dialog-title">
+        <div class="bio-share-panel">
+          <h2 id="bio-share-dialog-title">Compartir esta historia</h2>
+          <ul class="bio-share-options">
+            <li><a data-share-to="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><button type="button" data-instagram-share>Instagram</button></li>
+            <li><a data-share-to="facebook" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+            <li><a data-share-to="telegram" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+            <li><a data-share-to="x" target="_blank" rel="noopener noreferrer">X (Twitter)</a></li>
+            <li><a data-share-to="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a data-share-to="correo">Correo electrónico</a></li>
+            <li><button type="button" data-copy-share>Copiar enlace</button></li>
+          </ul>
+          <input type="url" aria-label="Enlace de la biografía" readonly hidden>
+          <p class="bio-share-status" role="status"></p>
+          <div data-instagram-inbox hidden>
+            <a href="https://www.instagram.com/direct/inbox/" target="_blank" rel="noopener noreferrer">Abrir mensajes de Instagram</a>
+          </div>
+          <form method="dialog"><button type="submit" autofocus>Cerrar</button></form>
+        </div>
+      </dialog>
+    `;
+
+    activarCompartirBiografia(p, urlPublica.href);
+
+    const fotoBio = document.querySelector('.bio-image-trigger');
+    const abrirFoto = () => {
+        fotoActivadora = fotoBio;
+        fotoCompleta.src = fotoGrande;
+        fotoCompleta.alt = `Fotografía de ${p.nombre}`;
+        visorFoto.showModal();
+        document.getElementById('bio-image-close').focus();
+    };
+    fotoBio.addEventListener('click', abrirFoto);
+
+    document.querySelectorAll('.bio-extra-image-trigger').forEach(activador => {
+      activador.addEventListener('click', () => {
+        fotoActivadora = activador;
+        fotoCompleta.src = activador.dataset.imageSrc;
+        fotoCompleta.alt = activador.dataset.imageAlt;
+        visorFoto.showModal();
+        document.getElementById('bio-image-close').focus();
+      });
+    });
+
+    const carrusel = document.querySelector('.bio-carousel');
+    if (carrusel) {
+      const fotos = fotosAdicionales;
+      const etapa = carrusel.querySelector('.bio-carousel-stage');
+      const imagen = carrusel.querySelector('.bio-extra-photo');
+      const activador = carrusel.querySelector('.bio-extra-image-trigger');
+      const anterior = carrusel.querySelector('.bio-carousel-previous');
+      const siguiente = carrusel.querySelector('.bio-carousel-next');
+      const posicion = carrusel.querySelector('.bio-carousel-position');
+      let indice = 0;
+      let inicioToque = null;
+      let gestoDeslizado = false;
+
+      const mostrarFoto = nuevoIndice => {
+        indice = Math.max(0, Math.min(nuevoIndice, fotos.length - 1));
+        const foto = fotos[indice];
+        imagen.src = foto.miniatura;
+        imagen.alt = foto.alt;
+        imagen.width = foto.ancho;
+        imagen.height = foto.alto;
+        activador.dataset.imageSrc = foto.detalle;
+        activador.dataset.imageAlt = foto.alt;
+        activador.setAttribute(
+          'aria-label',
+          `Ampliar fotografía de archivo ${indice + 1} de ${fotos.length} de ${p.nombre}`
+        );
+        etapa.setAttribute('aria-label', `Fotografía ${indice + 1} de ${fotos.length}`);
+        posicion.textContent = `${indice + 1} de ${fotos.length}`;
+        anterior.disabled = indice === 0;
+        siguiente.disabled = indice === fotos.length - 1;
+      };
+
+      anterior.addEventListener('click', () => mostrarFoto(indice - 1));
+      siguiente.addEventListener('click', () => mostrarFoto(indice + 1));
+      etapa.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') {
+          event.preventDefault();
+          mostrarFoto(indice - 1);
+        } else if (event.key === 'ArrowRight') {
+          event.preventDefault();
+          mostrarFoto(indice + 1);
+        } else if (event.key === 'Home') {
+          event.preventDefault();
+          mostrarFoto(0);
+        } else if (event.key === 'End') {
+          event.preventDefault();
+          mostrarFoto(fotos.length - 1);
+        }
+      });
+      etapa.addEventListener('pointerdown', event => {
+        if (event.pointerType === 'touch' || event.pointerType === 'pen') {
+          inicioToque = { x: event.clientX, y: event.clientY };
+          gestoDeslizado = false;
+        }
+      });
+      etapa.addEventListener('pointerup', event => {
+        if (!inicioToque) {
+          return;
+        }
+        const diferenciaX = event.clientX - inicioToque.x;
+        const diferenciaY = event.clientY - inicioToque.y;
+        inicioToque = null;
+        if (Math.abs(diferenciaX) < 45 || Math.abs(diferenciaX) <= Math.abs(diferenciaY)) {
+          return;
+        }
+        gestoDeslizado = true;
+        mostrarFoto(indice + (diferenciaX < 0 ? 1 : -1));
+      });
+      etapa.addEventListener('pointercancel', () => {
+        inicioToque = null;
+      });
+      activador.addEventListener('click', event => {
+        if (gestoDeslizado) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          gestoDeslizado = false;
+        }
+      }, true);
+    }
+
+    aplicarGlosario();
+  })
+  .catch(err => {
+    console.error('Error al cargar la biografía:', err);
+    document.getElementById('detalle-container').innerHTML = `
+      <section class="bio-error" aria-labelledby="bio-error-title">
+        <h1 id="bio-error-title">No se pudo cargar la biografía</h1>
+        <p>Probá recargar la página.</p>
+        ${enlacesRetorno()}
+      </section>`;
+  });
+</script>
+
+<footer>
+                                <div class="footer-line"></div>
+                                <div class="footer-content">
+                                        <div class="footer-logos">
+                                            <img class="footer-logo" src="./logo_club.png" alt="Escudo del Club de Gimnasia y Esgrima La Plata" width="244" height="374" loading="lazy" decoding="async">
+                                            <img src="recursos/optimizados/ddhh-320.png" alt="Subcomisión de Derechos Humanos de Gimnasia"
+                                                    class="footer-logo" width="320" height="320" loading="lazy" decoding="async" />
+                                        </div>
+                                        <div class="social-icons">
+                                                <a href="https://www.instagram.com/subcomisionddhhcge/"
+                                                        aria-label="Instagram"
+                                                        class="icon instagram"
+                                                        target="_blank"
+                                                        rel="noopener noreferrer">
+                                                        <svg
+                                                                xmlns="http://www.w3.org/2000/svg"
+                                                                fill="#242750"
+                                                                viewBox="0 0 24 24"
+                                                                width="24"
+                                                                height="24">
+                                                                <path
+                                                                        d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm10 2c1.65 0 3 1.35 3 3v10c0 1.65-1.35 3-3 3H7c-1.65 0-3-1.35-3-3V7c0-1.65 1.35-3 3-3h10zm-5 3a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm4.5-2.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z" />
+                                                        </svg>
+                                                </a>
+                                                <a href="https://www.youtube.com/@subcomisionderechoshumanos3840" aria-label="YouTube"
+                                                        class="icon youtube"
+                                                        target="_blank"
+                                                        rel="noopener noreferrer">
+                                                        <svg
+                                                                xmlns="http://www.w3.org/2000/svg"
+                                                                fill="#242750"
+                                                                viewBox="0 0 24 24"
+                                                                width="24"
+                                                                height="24">
+                                                                <path
+                                                                        d="M19.8 7.2a2.41 2.41 0 0 0-1.7-1.7C16.5 5 12 5 12 5s-4.5 0-6.1.5a2.41 2.41 0 0 0-1.7 1.7A25.42 25.42 0 0 0 4 12a25.42 25.42 0 0 0 .2 4.8 2.41 2.41 0 0 0 1.7 1.7c1.6.5 6.1.5 6.1.5s4.5 0 6.1-.5a2.41 2.41 0 0 0 1.7-1.7A25.42 25.42 0 0 0 20 12a25.42 25.42 0 0 0-.2-4.8zM10 15.5v-7l6 3.5-6 3.5z" />
+                                                        </svg>
+                                                </a>
+                                                <a href="https://www.facebook.com/p/Subcomisi%C3%B3n-de-Derechos-Humanos-del-Club-de-Gimnasia-y-Esgrima-La-Plata-100086030976254/" aria-label="Facebook" class="icon facebook" target="_blank" rel="noopener noreferrer">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                                                        <path d="M14 22v-9h3l.5-3H14V8c0-.9.3-1.5 1.6-1.5H18V3.8c-.5-.1-1.4-.3-2.6-.3C12.7 3.5 11 5.1 11 8v2H8v3h3v9z" />
+                                                    </svg>
+                                                </a>
+                                                <a href="https://x.com/subcoddhhcge" aria-label="X (Twitter)" class="icon x-twitter" target="_blank" rel="noopener noreferrer">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                                                        <path d="M17.3 3H20l-5.9 6.8L21 21h-5.4l-4.2-6.7L5.5 21H2.8l6.9-7.9L3 3h5.5l3.8 6.1L17.3 3zM16.6 19h1.5L7.5 4.9H5.9z" />
+                                                    </svg>
+                                                </a>
+                                        </div>
+                                </div>
+
+                        </footer>
+</body>
+</html>
