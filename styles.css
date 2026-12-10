@@ -3731,6 +3731,16 @@ main select {
   }
 }
 
+@media (max-width: 600px) {
+  #detalle-container:has(.bio-share-floating) {
+    padding-inline-end: 0;
+  }
+
+  #detalle-container .bio-share-floating {
+    margin-inline-end: 0;
+  }
+}
+
 .bio-share-editorial {
   width: min(100%, 76ch);
   margin: clamp(1.75rem, 4vw, 3rem) auto;
