@@ -625,7 +625,7 @@ function actualizarUrlFiltros() {
   if (enDetalle) {
     if (query) url.searchParams.set('filtros', query);
     else url.searchParams.delete('filtros');
-    document.querySelectorAll('.bio-nav a, .bio-back-link[href^="biografias.html"]').forEach(enlace => {
+    document.querySelectorAll('.bio-back-link[href^="biografias.html"]').forEach(enlace => {
       const destino = new URL(enlace.href);
       if (destino.pathname === url.pathname) {
         if (query) destino.searchParams.set('filtros', query);

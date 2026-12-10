@@ -125,43 +125,6 @@
             margin: 0;
         }
 
-        .bio-nav {
-            margin: 4rem 0 0;
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: stretch;
-            gap: 1rem;
-        }
-
-        .bio-nav-link {
-            min-width: 220px;
-            border: 2px solid #242750;
-            border-radius: 8px;
-            padding: 0.75rem 1rem;
-            text-decoration: none;
-            color: #242750;
-            font-family: 'Public Sans', sans-serif;
-            font-size: 1rem;
-            text-align: center;
-            background: rgba(255, 255, 255, 0.88);
-            transition: background-color 0.2s ease, color 0.2s ease;
-        }
-
-        .bio-nav-link:hover,
-        .bio-nav-link:focus-visible {
-            background: #242750;
-            color: #fff;
-            outline: none;
-        }
-
-        .bio-nav-link[aria-disabled="true"] {
-            pointer-events: none;
-            border-color: #9fb0bf;
-            color: #7b8a98;
-            background: rgba(255, 255, 255, 0.6);
-        }
-
         @media (max-width: 768px) {
             .bio-top {
                 flex-direction: column;
@@ -169,16 +132,6 @@
             }
             .bio-info {
                 text-align: left;
-            }
-
-            .bio-nav {
-                flex-direction: column;
-                align-items: stretch;
-            }
-
-            .bio-nav-link {
-                width: 100%;
-                min-width: 0;
             }
 
             .bio-video-embed {
@@ -270,30 +223,8 @@ function urlBiografias() {
     return `biografias.html${query ? `?${query}` : ''}`;
 }
 
-function urlDetalle(persona) {
-    const parametros = new URLSearchParams({
-        id: persona.id
-    });
-
-    const filtrosGuardados = new URLSearchParams(location.search).get('filtros');
-
-    if (filtrosGuardados) {
-        parametros.set('filtros', filtrosGuardados);
-    }
-
-    return `${window.location.pathname}?${parametros.toString()}`;
-}
-
 function enlacesRetorno() {
     return `<p><a class="bio-back-link" href="${urlBiografias()}">← Volver a biografías</a> <a class="bio-back-link" href="index.html">Ir al inicio</a></p>`;
-}
-
-function construirLinkNavegacion(persona, etiqueta) {
-    if (!persona) {
-        return `<span class="bio-nav-link" aria-disabled="true">${etiqueta}</span>`;
-    }
-
-    return `<a class="bio-nav-link" href="${urlDetalle(persona)}" aria-label="${etiqueta}: ${escaparHTML(persona.nombre)}">${etiqueta}<span class="bio-nav-name">${escaparHTML(persona.nombre)}</span></a>`;
 }
 
 function activarCompartirBiografia(persona, url) {
@@ -675,22 +606,6 @@ Promise.all([
       return;
     }
 
-    const listaOrdenada = [...personas].sort((a, b) =>
-      a.nombre.trim().localeCompare(b.nombre.trim(), 'es', { sensitivity: 'base' })
-    );
-    const indiceActual = listaOrdenada.findIndex(persona => persona.id === id);
-    const biografiaAnterior = indiceActual > 0 ? listaOrdenada[indiceActual - 1] : null;
-    const biografiaSiguiente = indiceActual < listaOrdenada.length - 1
-      ? listaOrdenada[indiceActual + 1]
-      : null;
-
-    const navHtml = `
-            <nav class="bio-nav" aria-label="Navegación entre biografías">
-                ${construirLinkNavegacion(biografiaAnterior, '← Anterior')}
-                ${construirLinkNavegacion(biografiaSiguiente, 'Siguiente →')}
-            </nav>
-        `;
-
     const entradaVideos = videosPorId[p.id];
     const videos = Array.isArray(entradaVideos) ? entradaVideos : entradaVideos ? [entradaVideos] : [];
     const videoHtml = videos.length
@@ -823,7 +738,6 @@ Promise.all([
           <p>Compartí esta historia para que siga llegando a más personas.</p>
           <button class="boton-contacto" type="button" data-share-biografia>Compartir esta historia</button>
         </section>
-            ${navHtml}
       </div>
       <button class="bio-share-floating" type="button" data-share-biografia aria-label="Compartir esta historia">
         <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
