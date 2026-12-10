@@ -271,10 +271,17 @@ function urlBiografias() {
 }
 
 function urlDetalle(persona) {
-    const parametros = new URLSearchParams({ id: persona.id });
+    const parametros = new URLSearchParams({
+        id: persona.id
+    });
+
     const filtrosGuardados = new URLSearchParams(location.search).get('filtros');
-    if (filtrosGuardados) parametros.set('filtros', filtrosGuardados);
-    return `detalle.html?${parametros.toString()}`;
+
+    if (filtrosGuardados) {
+        parametros.set('filtros', filtrosGuardados);
+    }
+
+    return `${window.location.pathname}?${parametros.toString()}`;
 }
 
 function enlacesRetorno() {
